@@ -1,3 +1,9 @@
+![Human Made](https://img.shields.io/badge/content-human--made-brightgreen?logo=github) 
+
+*All files in this repository are created by humans. AI tools may be used for research, but no AI-generated content is included*
+
+---
+
 Modern game development doesn't happen inside a single ecosystem.
 
 A typical project combines C++, C#, Rust, scripting languages, asset pipelines, build tools, editors and platform-specific tooling. Every language brings its own package manager. Every ecosystem introduces its own dependency model, metadata format and registry.
